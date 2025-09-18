@@ -1,0 +1,14 @@
+// 全てのscssファイルを読み込む
+
+// foundation
+@use "foundation/base";
+
+// layout
+@use "layout/footer";
+@use "layout/header";
+
+// object
+@use "object/component/button";
+@use "object/component/card";
+@use "object/utility/spacing";
+@use "object/utility/text";
