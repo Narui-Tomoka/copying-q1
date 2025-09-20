@@ -2,6 +2,7 @@
 @use "./_variables" as vars;
 .inner {
   max-width: vars.$inner-width;
+  padding: 0 3%;
   margin: 0 auto;
 }
 

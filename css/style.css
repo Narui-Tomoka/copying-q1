@@ -1,3 +1,4 @@
+/* 使用した命名規則は「BEM」です */
 html {
   font-size: 16px;
 }
@@ -34,6 +35,7 @@ p {
 
 .inner {
   max-width: 850px;
+  padding: 0 3%;
   margin: 0 auto;
 }
 
@@ -51,7 +53,7 @@ p {
 }
 
 .header {
-  padding: 8px 0;
+  padding: 8px 20px;
   background-color: #fff;
 }
 .header__menu {
@@ -88,11 +90,17 @@ p {
   margin-bottom: 100px;
 }
 .keyvisual__img {
-  padding: 300px 0;
+  padding: 300px 0px;
   background: url(../img/1920x600.png) no-repeat center/cover;
 }
+@media screen and (max-width: 600px) {
+  .keyvisual__img {
+    padding: 460px 0px;
+  }
+}
 
-.about__title::after, .bicycle__title::after {
+.about__title::after,
+.bicycle__title::after {
   content: "";
   display: block;
   width: 100%;
@@ -103,7 +111,8 @@ p {
 .about {
   margin-bottom: 100px;
 }
-.about__title, .bicycle__title {
+.about__title,
+.bicycle__title {
   font-size: 2rem;
   width: fit-content;
   margin-bottom: 50px;
@@ -115,13 +124,20 @@ p {
   flex-direction: row;
   justify-content: center;
 }
+@media screen and (max-width: 600px) {
+  .about__card {
+    flex-direction: column;
+    max-width: 300px;
+  }
+}
 .about__img {
   align-self: center;
   margin-right: 20px;
   border-radius: 50%;
 }
-.about__name, .bicycle__card-title {
-  padding: 10px 0;
+.about__name,
+.bicycle__card-title {
+  padding: 10px 0px;
   font-size: 1rem;
 }
 .about__text {
@@ -134,11 +150,29 @@ p {
 .bicycle__list {
   display: flex;
   flex-direction: row;
-  justify-content: center;
+  justify-content: space-between;
   gap: 10px;
 }
+@media screen and (max-width: 600px) {
+  .bicycle__list {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+.bicycle__item {
+  flex: 1 1 30%;
+}
+.bicycle__img {
+  max-width: 100%;
+  display: block;
+}
+@media screen and (max-width: 600px) {
+  .bicycle__img {
+    flex: 1 1 95%;
+  }
+}
 .bicycle__card-title {
-  padding: 10px 0;
+  padding: 10px 0px;
 }
 .bicycle__text {
   font-size: 0.95rem;
